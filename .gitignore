@@ -1,0 +1,78 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.env
+.venv/
+pip-wheel-metadata/
+
+# Virtual Environment
+.env/
+.venv/
+ENV/
+env.bak/
+venv.bak/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# OS
+Thumbs.db
+Desktop.ini
+
+# Logs
+*.log
+logs/
+
+# Data files
+*.db
+*.sqlite
+*.sqlite3
+*.csv
+*.xlsx
+*.xls
+*.json
+
+# Secrets
+secrets.json
+config.json
+config.ini
+.env.local
+*.key
+*.pem
+
+# Build
+build/
+dist/
+*.egg-info/
+*.egg
+MANIFEST
+
+# Coverage
+.coverage
+htmlcov/
+.pytest_cache/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Project specific
+solutions/*.py  # Игнорируем решения пользователя
+!solutions/README.md
+!solutions/TEMPLATE.md
+
+# Audio/video samples
+*.mp3
+*.wav
+*.mp4
+*.jpg
+*.png
